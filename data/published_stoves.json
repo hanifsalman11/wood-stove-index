@@ -738,5 +738,15 @@
     "max_sqft": 2000,
     "flue_in": 6,
     "date": "2026-12-08"
+  },
+  {
+    "stove_name": "Comfortbilt Pellet Stove Auger Not Turning",
+    "slug": "comfortbilt-pellet-stove-auger-not-turning-btu-chimney-calculator",
+    "title": "Comfortbilt Pellet Stove Auger Not Turning BTU Sizing, Chimney 3-2-10 Rule & Fuel Calculator (2026)",
+    "description": "Calculate exact heating BTU coverage, NFPA 211 3-2-10 chimney pipe height, and winter fuel cords/pellets for Comfortbilt Pellet Stove Auger Not Turning.",
+    "peak_btu": 50000,
+    "max_sqft": 2200,
+    "flue_in": 3,
+    "date": "2026-12-23"
   }
 ]

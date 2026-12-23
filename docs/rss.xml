@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/wood-stove-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Comfortbilt Pellet Stove Auger Not Turning BTU Sizing, Chimney 3-2-10 Rule & Fuel Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/wood-stove-index/comfortbilt-pellet-stove-auger-not-turning-btu-chimney-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/wood-stove-index/comfortbilt-pellet-stove-auger-not-turning-btu-chimney-calculator.html</guid>
+      <description>Calculate exact heating BTU coverage, NFPA 211 3-2-10 chimney pipe height, and winter fuel cords/pellets for Comfortbilt Pellet Stove Auger Not Turning.</description>
+    </item>
+    <item>
       <title>Drolet Wood Stove Damper BTU Sizing, Chimney 3-2-10 Rule & Fuel Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/wood-stove-index/drolet-wood-stove-damper-btu-chimney-calculator.html</link>
       <guid>https://hanifsalman11.github.io/wood-stove-index/drolet-wood-stove-damper-btu-chimney-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/wood-stove-index/drolet-wood-stove-models-btu-chimney-calculator.html</link>
       <guid>https://hanifsalman11.github.io/wood-stove-index/drolet-wood-stove-models-btu-chimney-calculator.html</guid>
       <description>Calculate exact heating coverage (2,000 sq ft / 75,000 BTU), NFPA 211 3-2-10 chimney height (7.0' above 6/12 roof), and winter fuel usage (3.0 Full Cords of Seasoned Hardwood (<20% Moisture Content)) for Drolet Wood Stove Models.</description>
-    </item>
-    <item>
-      <title>Drolet Wood Stove Parts BTU Sizing, Chimney 3-2-10 Rule & Fuel Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/wood-stove-index/drolet-wood-stove-parts-btu-chimney-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/wood-stove-index/drolet-wood-stove-parts-btu-chimney-calculator.html</guid>
-      <description>Calculate exact heating coverage (2,000 sq ft / 75,000 BTU), NFPA 211 3-2-10 chimney height (7.0' above 6/12 roof), and winter fuel usage (3.0 Full Cords of Seasoned Hardwood (<20% Moisture Content)) for Drolet Wood Stove Parts.</description>
     </item>
   </channel>
 </rss>
